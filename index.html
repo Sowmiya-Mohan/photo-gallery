@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Photo Gallery</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin: 0;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card img:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        .description {
+            padding: 15px;
+        }
+
+        .description h2 {
+            margin: 0 0 10px;
+            color: #333;
+        }
+
+        .description p {
+            color: #666;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Photo Gallery</h1>
+
+    <div class="gallery">
+
+        <!-- Photo 1 -->
+        <div class="card">
+            <img src="https://picsum.photos/id/1015/500/300" alt="Mountain">
+            <div class="description">
+                <h2>Mountain</h2>
+                <p>
+                    A beautiful mountain landscape surrounded by nature
+                    and fresh air.
+                </p>
+            </div>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="card">
+            <img src="https://picsum.photos/id/1016/500/300" alt="Nature">
+            <div class="description">
+                <h2>Nature</h2>
+                <p>
+                    A peaceful natural environment with beautiful scenery
+                    and greenery.
+                </p>
+            </div>
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="card">
+            <img src="https://picsum.photos/id/1025/500/300" alt="Dog">
+            <div class="description">
+                <h2>Lovely Dog</h2>
+                <p>
+                    A cute dog enjoying a relaxing day outdoors.
+                </p>
+            </div>
+        </div>
+
+        <!-- Photo 4 -->
+        <div class="card">
+            <img src="https://picsum.photos/id/1035/500/300" alt="River">
+            <div class="description">
+                <h2>River</h2>
+                <p>
+                    A calm river flowing through a beautiful green landscape.
+                </p>
+            </div>
+        </div>
+
+        <!-- Photo 5 -->
+        <div class="card">
+            <img src="https://picsum.photos/id/1043/500/300" alt="Forest">
+            <div class="description">
+                <h2>Forest</h2>
+                <p>
+                    A peaceful forest filled with trees and natural beauty.
+                </p>
+            </div>
+        </div>
+
+        <!-- Photo 6 -->
+        <div class="card">
+            <img src="https://picsum.photos/id/1069/500/300" alt="Beach">
+            <div class="description">
+                <h2>Beach</h2>
+                <p>
+                    A relaxing beach with beautiful scenery and peaceful
+                    surroundings.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
